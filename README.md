@@ -101,6 +101,13 @@ Open `_data/publications.yml` and add an entry at the top:
 | PDFs and other downloads (CV, etc.) | `files/` |
 | Colors, fonts, layout | `assets/site.css` and `templates/` (ask for help) |
 
+## Update your CV
+
+1. Save the new PDF as `files/Pespeni_CV.pdf`, replacing the old one.
+2. In `_data/people.yml`, change the month and year in your CV link:
+   `label: CV (PDF, updated December 2026)`.
+3. Commit and push. Visitors get the new CV right away.
+
 ## If something goes wrong
 
 If the **Actions** tab shows a red ✗, the site keeps showing the last good
