@@ -29,9 +29,9 @@ h3, .h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; line-hei
 
 /* Header */
 .topbar { background: var(--ocean); color: #E8EEF0; position: sticky; top: 0; z-index: 5; }
-.bar { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between; padding-top: 14px; padding-bottom: 14px; }
+.bar { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between; padding-top: 10px; padding-bottom: 10px; }
 .brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-family: var(--serif); font-size: 26px; font-weight: 600; }
-.brand img { width: 40px; height: 40px; border-radius: 50%; background: #fff; }
+.brand img { width: 56px; height: 56px; border-radius: 50%; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 15px; font-weight: 500; }
 .topbar nav a { color: #E8EEF0; text-decoration: none; padding: 8px 0; border-bottom: 2px solid transparent; }
 .topbar nav a:hover, .topbar nav a[aria-current] { color: #fff; border-bottom-color: var(--orange); }
@@ -242,3 +242,11 @@ a.hl:hover .hl-fig span { margin-left: 4px; }
 .to-top:hover, .to-top:focus-visible { background: #E9824A; }
 @media (max-width: 600px) { .to-top { right: 16px; bottom: 16px; width: 42px; height: 42px; } }
 @media print { .to-top { display: none; } }
+
+/* Footer logo with download */
+.foot-logo { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; font-size: 13px; color: #B9CDD1 !important; }
+.foot-logo img { width: 104px; height: 104px; border-radius: 50%; background: #fff; transition: transform .2s; }
+.foot-logo:hover img { transform: scale(1.04); }
+.foot-logo:hover span { color: #fff; text-decoration: underline; }
+.foot-main { flex: 1 1 260px; }
+@media (max-width: 600px) { .brand img { width: 46px; height: 46px; } .brand { font-size: 23px; } }

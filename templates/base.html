@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ site.tagline }}">
-<link rel="icon" href="/images/site/logo.png">
+<link rel="icon" href="/images/site/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap bar">
-    <a class="brand" href="/"><img src="/images/site/logo.png" alt="" width="40" height="40"><span>{{ site.title }}</span></a>
+    <a class="brand" href="/"><img src="/images/site/logo-mark.png" alt="" width="56" height="56"><span>{{ site.title }}</span></a>
     <nav aria-label="Main">
       {% for href, label in [('/research/','Research'),('/publications/','Publications'),('/people/','People'),('/news/','News'),('/photos/','Photos'),('/join/','Join us')] %}
       <a href="{{ href }}"{% if page and href.strip('/') == page %} aria-current="page"{% endif %}>{{ label }}</a>
@@ -28,7 +28,11 @@
 </main>
 <footer class="footer">
   <div class="wrap foot">
-    <div>
+    <a class="foot-logo" href="/images/site/pespeni-lab-logo.png" download="Pespeni-Lab-logo.png" title="Download the lab logo">
+      <img src="/images/site/logo-footer.png" alt="Pespeni Lab logo" width="104" height="104" loading="lazy">
+      <span>Download logo</span>
+    </a>
+    <div class="foot-main">
       <div class="foot-title">{{ site.title }}</div>
       <p>{{ site.department }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
     </div>
