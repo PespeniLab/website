@@ -15,7 +15,7 @@
         <h2>{{ p.name }}</h2>
         <div class="role">{{ p.role }}</div>
         <p>{{ p.bio }}</p>
-        {% if p.links %}<p class="links">{% for l in p.links if not l.note %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+        {% if p.links %}{% set plain = p.links|rejectattr("note")|list %}{% if plain %}<p class="links">{% for l in plain %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
         {% for l in p.links if l.note %}<p class="link-feature"><a href="{{ l.url }}">{{ l.label }}</a> <span>{{ l.note }}</span></p>{% endfor %}{% endif %}
       </div>
     </article>
