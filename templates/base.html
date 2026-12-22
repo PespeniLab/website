@@ -59,6 +59,15 @@
   });
 })();
 </script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest('.video-poster'); if (!a) return;
+  e.preventDefault();
+  var f = document.createElement('iframe');
+  f.src = a.dataset.embed; f.title = 'YouTube video'; f.allow = 'autoplay; fullscreen'; f.allowFullscreen = true;
+  a.replaceWith(f);
+});
+</script>
 <!-- Visitor counts (GoatCounter: no cookies, no personal data) -->
 <script data-goatcounter="https://pespenilab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>

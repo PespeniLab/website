@@ -2,7 +2,7 @@
 {% block content %}
 <article class="wrap narrow section post">
   <a class="more" href="/news/">← All news</a>
-  <div class="date">{{ post.date|nicedate }}</div>
+  <div class="date">{{ post.date_label or (post.date|nicedate) }}</div>
   <h1>{{ post.title }}</h1>
   {% if post.archived %}<p class="notice">This is an archived posting and may no longer be open.</p>{% endif %}
   <div class="prose">{{ post.html }}</div>

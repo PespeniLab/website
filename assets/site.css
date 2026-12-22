@@ -254,3 +254,12 @@ a.hl:hover .hl-fig span { margin-left: 4px; }
 /* A featured link with a short description (e.g., profile articles) */
 .link-feature { margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: var(--muted); }
 .link-feature a { font-weight: 600; margin-right: 4px; }
+
+/* Video with our own preview image (click to play) */
+.video-poster { position: absolute; inset: 0; display: block; border-radius: 8px; overflow: hidden; background: #0F2E36; }
+.video-poster img, .theme .video-poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; border-radius: 0; margin: 0; opacity: .9; transition: opacity .2s; }
+.video-poster:hover img { opacity: 1; }
+.video-poster .play { position: absolute; left: 50%; top: 50%; width: 72px; height: 72px; margin: -36px 0 0 -36px; border-radius: 50%;
+  background: rgba(75,42,123,.92); box-shadow: 0 4px 18px rgba(0,0,0,.35); transition: background .2s, transform .2s; }
+.video-poster .play::after { content: ""; position: absolute; left: 29px; top: 22px; border-style: solid; border-width: 14px 0 14px 22px; border-color: transparent transparent transparent #fff; }
+.video-poster:hover .play { background: #E9824A; transform: scale(1.06); }

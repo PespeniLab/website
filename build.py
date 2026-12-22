@@ -37,15 +37,21 @@ def read_front_matter(path):
 
 
 def youtube(match):
-    vid = match.group(1)
+    vid, poster = match.group(1), match.group(2)
+    if poster:
+        # Our own preview image; the video loads only when someone clicks play.
+        return (f'<div class="video"><a class="video-poster" href="https://www.youtube.com/watch?v={vid}" '
+                f'data-embed="https://www.youtube-nocookie.com/embed/{vid}?autoplay=1" aria-label="Play video">'
+                f'<img src="/{poster.lstrip("/")}" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a></div>')
     return (f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" '
             'title="YouTube video" allowfullscreen loading="lazy"></iframe></div>')
 
 
 def md(text):
-    """Markdown to HTML. {{youtube:ID}} becomes an embedded video."""
+    """Markdown to HTML. {{youtube:ID}} becomes an embedded video;
+    {{youtube:ID|images/some-picture.jpg}} uses that picture as the preview."""
     out = markdown.markdown(text or "", extensions=["extra", "sane_lists"])
-    out = re.sub(r"<p>\{\{youtube:([\w-]+)\}\}</p>", youtube, out)
+    out = re.sub(r"<p>\{\{youtube:([\w-]+)(?:\|([^}]+))?\}\}</p>", youtube, out)
     return Markup(out)
 
 
