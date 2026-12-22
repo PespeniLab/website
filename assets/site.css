@@ -222,3 +222,10 @@ a.hl:hover .hl-fig span { margin-left: 4px; }
 .hl-wrap { padding-top: 56px; padding-bottom: 36px; }
 .hl-wrap .hl-grid { padding: 0; }
 .hl-label { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin: 0 0 16px; }
+
+/* Numbered publication list (counts down, newest first) */
+.pub-list.numbered li { display: grid; grid-template-columns: 44px 1fr; gap: 0 12px; scroll-margin-top: 90px; }
+.pub-num { font-family: var(--serif); font-size: 21px; line-height: 1.3; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.pub-num::after { content: "."; }
+.pub-list.numbered li:target { background: #F4EFFA; box-shadow: 0 0 0 12px #F4EFFA; border-radius: 2px; }
+@media (max-width: 600px) { .pub-list.numbered li { grid-template-columns: 30px 1fr; } .pub-num { font-size: 18px; } }

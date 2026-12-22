@@ -18,15 +18,14 @@
     {% endfor %}
   </ol>
   {% endif %}
-  {% for year, items in pub_years %}
-  <h2 class="year" id="y{{ year }}">{{ year }}</h2>
-  <ol class="pub-list">
-    {% for p in items %}
-    <li>
-      {% include "pub.html" %}
+  <h2 class="year" id="published">Published</h2>
+  <ol class="pub-list numbered">
+    {% for p in published %}
+    <li id="{{ p.title|slugify }}">
+      <span class="pub-num">{{ published|length - loop.index0 }}</span>
+      <div class="pub-body">{% include "pub.html" %}</div>
     </li>
     {% endfor %}
   </ol>
-  {% endfor %}
 </div>
 {% endblock %}

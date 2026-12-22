@@ -152,13 +152,11 @@ def main():
                      "html": md(body), "excerpt": (plain[:180] + "…") if len(plain) > 180 else plain})
     news.sort(key=lambda n: n["date"], reverse=True)
 
-    # Publications grouped by year
+    # Publications: in review/in press first, then published papers numbered
+    # newest first (counting down, like the CV)
     unpublished = [p for p in pubs if p.get("status")]
-    years = {}
-    for p in pubs:
-        if not p.get("status"):
-            years.setdefault(p["year"], []).append(p)
-    pub_years = sorted(years.items(), reverse=True)
+    published = sorted([p for p in pubs if not p.get("status")],
+                       key=lambda p: p["year"], reverse=True)
 
     timeline = build_timeline(people)
 
@@ -186,7 +184,7 @@ def main():
            news=[n for n in news if not n.get("archived")][:3])
     render("research.html", "research/index.html", page="research", title="Research", research=research)
     render("publications.html", "publications/index.html", page="publications", title="Publications",
-           pub_years=pub_years, unpublished=unpublished, count=len(pubs))
+           published=published, unpublished=unpublished, count=len(pubs))
     render("people.html", "people/index.html", page="people", title="People",
            current=people["current"], alumni_groups=alumni_groups, timeline=timeline)
     render("news_list.html", "news/index.html", page="news", title="News", news=news)
