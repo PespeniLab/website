@@ -40,6 +40,7 @@ current:
   - role: Postdoc
     start: 2026
     end: null
+  photo_position: 85% 20%
 - name: Kevin Hudnall
   role: Planetary Health Postdoctoral Fellow
   bio: Kevin is a Planetary Health Postdoctoral Fellow supported by the UVM Office of the Provost, co-advised with Drs. Elise

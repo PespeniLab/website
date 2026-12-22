@@ -10,7 +10,7 @@
   <div class="people-grid">
     {% for p in current %}
     <article class="person{% if loop.first %} pi{% endif %}" id="{{ p.name|slugify }}">
-      {% if p.photo %}<img src="/{{ p.photo }}" alt="{{ p.name }}" loading="lazy">{% else %}<div class="initials" aria-hidden="true">{{ p.name.split()[0][0] }}{{ p.name.split()[-1][0] }}</div>{% endif %}
+      {% if p.photo %}<img src="/{{ p.photo }}" alt="{{ p.name }}" loading="lazy"{% if p.photo_position %} style="object-position: {{ p.photo_position }}"{% endif %}>{% else %}<div class="initials" aria-hidden="true">{{ p.name.split()[0][0] }}{{ p.name.split()[-1][0] }}</div>{% endif %}
       <div>
         <h2>{{ p.name }}</h2>
         <div class="role">{{ p.role }}</div>
@@ -49,7 +49,7 @@
   <div class="alumni-grid">
     {% for a in people %}
     <div class="alum">
-      {% if a.photo %}<img src="/{{ a.photo }}" alt="{{ a.name }}" loading="lazy">{% else %}<div class="initials small-i" aria-hidden="true">{{ a.name.split()[0][0] }}{{ a.name.split()[-1][0] }}</div>{% endif %}
+      {% if a.photo %}<img src="/{{ a.photo }}" alt="{{ a.name }}" loading="lazy"{% if a.photo_position %} style="object-position: {{ a.photo_position }}"{% endif %}>{% else %}<div class="initials small-i" aria-hidden="true">{{ a.name.split()[0][0] }}{{ a.name.split()[-1][0] }}</div>{% endif %}
       <div><div class="name">{{ a.name }}</div><div class="muted small">{{ a.in_lab }}</div>{% if a.now %}<div class="now">Now: {{ a.now }}</div>{% endif %}</div>
     </div>
     {% endfor %}
