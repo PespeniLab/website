@@ -229,3 +229,6 @@ a.hl:hover .hl-fig span { margin-left: 4px; }
 .pub-num::after { content: "."; }
 .pub-list.numbered li:target { background: #F4EFFA; box-shadow: 0 0 0 12px #F4EFFA; border-radius: 2px; }
 @media (max-width: 600px) { .pub-list.numbered li { grid-template-columns: 30px 1fr; } .pub-num { font-size: 18px; } }
+
+/* Journal names stand out in citations */
+.pub-meta em.journal { font-weight: 600; color: var(--violet); }
