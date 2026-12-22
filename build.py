@@ -87,9 +87,14 @@ def versioned_file(m):
     return f'href="{url}?v={_file_versions[url]}"'
 
 
+PAGES = []  # real pages (not redirects or 404) for the sitemap
+
+
 def write(path, content):
     # Links that leave the site (papers, press, profiles) open in a new tab;
     # links between our own pages stay in the same tab.
+    if path.endswith("index.html") and 'http-equiv="refresh"' not in content:
+        PAGES.append(path[: -len("index.html")])
     if path.endswith(".html"):
         content = EXTERNAL_LINK.sub(r'<a \1 target="_blank" rel="noopener">', content)
         # Files we host (CV, PDFs) get a version tag that changes when the file
@@ -233,6 +238,16 @@ def main():
             shutil.copytree(os.path.join(ROOT, folder), os.path.join(OUT, folder))
     if os.path.exists(os.path.join(ROOT, "CNAME")):
         shutil.copy(os.path.join(ROOT, "CNAME"), OUT)
+    # Sitemap and robots.txt so search engines find every page
+    base = site["url"].rstrip("/")
+    today = datetime.date.today().isoformat()
+    urls = "".join(f"<url><loc>{base}/{p}</loc><lastmod>{today}</lastmod></url>\n" for p in sorted(set(PAGES)))
+    with open(os.path.join(OUT, "sitemap.xml"), "w") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + "</urlset>\n")
+    with open(os.path.join(OUT, "robots.txt"), "w") as f:
+        f.write(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n")
+
     print(f"Built {len(news)} news posts, {len(pubs)} publications into _site/")
 
 
