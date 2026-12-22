@@ -12,10 +12,11 @@ current:
   links:
   - label: CV (PDF)
     url: /files/Pespeni_CV.pdf
-  - label: Origin of a Biologist (essay)
-    url: /files/Origin-of-a-Biologist-Pespeni.pdf
   - label: Email
     url: mailto:mpespeni@uvm.edu
+  - label: Origin of a Biologist
+    url: /files/Origin-of-a-Biologist-Pespeni.pdf
+    note: Melissa’s personal-to-professional journey and her work to widen access to science, a 2019 profile by Joshua Brown
 - name: Daniel Sadler
   role: Postdoctoral Researcher
   photo: images/people/daniel-sadler.jpg

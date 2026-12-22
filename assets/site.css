@@ -250,3 +250,7 @@ a.hl:hover .hl-fig span { margin-left: 4px; }
 .foot-logo:hover span { color: #fff; text-decoration: underline; }
 .foot-main { flex: 1 1 260px; }
 @media (max-width: 600px) { .brand img { width: 46px; height: 46px; } .brand { font-size: 23px; } }
+
+/* A featured link with a short description (e.g., profile articles) */
+.link-feature { margin: 10px 0 0; font-size: 15px; line-height: 1.5; color: var(--muted); }
+.link-feature a { font-weight: 600; margin-right: 4px; }
