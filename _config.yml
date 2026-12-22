@@ -1,0 +1,85 @@
+# Site-wide settings. Change these and the whole site updates.
+title: Pespeni Lab
+tagline: Evolutionary and ecological genomics in a diverse and changing world
+url: https://pespenilab.org
+department: Department of Biology, University of Vermont
+email: mpespeni@uvm.edu
+links:
+  google_scholar: https://scholar.google.com/citations?hl=en&user=nhxgpkMAAAAJ&sortby=pubdate
+  researchgate: https://www.researchgate.net/profile/Melissa_Pespeni
+  github: https://github.com/PespeniLab
+  orcid: https://orcid.org/0000-0001-5447-6678
+  uvm_biology: http://www.uvm.edu/~biology/
+
+# Home page
+hero_title: How aquatic life adapts on a rapidly changing planet
+hero_text: >-
+  We study the processes that generate and impact the incredible biodiversity on this blue planet.
+  By linking genes to phenotypes to the environment, we ask which populations and species can adapt to warming,
+  acidification and disease, and why. Our work spans sea urchins, copepods and sea stars, across broad
+  environmental gradients.
+hero_image: images/site/hero-urchins.jpg
+hero_caption: Purple and red sea urchins in a tide pool
+lab_photo: images/site/lab-fall-2026.jpg
+lab_photo_caption: The Pespeni Lab, fall 2026
+
+highlights:
+  - figure: Gordon Conference Chair
+    text: Elected Vice Chair (2027) and Chair (2029), Ecological and Evolutionary Genomics
+    link: /people/#melissa-h-pespeni
+  - figure: "$6.2M in funding"
+    text: External research funding as PI, including a new $1.1M NSF award (2026)
+    link: /news/nsf-intertidal-resilience-award/
+  - figure: "PNAS 2025 ×2"
+    text: Rapid adaptation to multiple stressors, and the evolution of evolvability
+    link: /publications/#y2025
+  - figure: In the news
+    text: Yale Environment 360 on Sea Star Wasting Disease, 2026
+    link: https://e360.yale.edu/features/sea-star-wasting-disease
+  - figure: Trainees who lead
+    text: Alumni now faculty, at NOAA and at the Max Planck Society
+    link: /people/#alumni
+
+# Lab trainees (students, postdocs, technicians) shown in bold in author lists.
+# Format: "Surname, first initial". Add new lab members here.
+mentees:
+  - Arvelo, A
+  - Ashlock, L
+  - Bassett, C
+  - Brennan, R
+  - Britton, O
+  - Buscher, H
+  - Capsey, K
+  - Crooker, J
+  - Cubanski, L
+  - Cull-Host, J
+  - Darwin, C
+  - Deir, C
+  - Garrett, A
+  - Glynn, V
+  - Griggs, E
+  - Hall, A
+  - Hargarten, H
+  - Huber, K
+  - Hudnall, K
+  - Kaloudis, E
+  - Lerner, S
+  - Lloyd, M
+  - Longman, E
+  - Makukhov, A
+  - McCracken, A
+  - Papoulias, A
+  - Pelletier, A
+  - Petak, C
+  - Real, Y
+  - Rege-Colt, M
+  - Rodger, A
+  - Sadler, D
+  - Saratkar, C
+  - Sasaki, M
+  - Sharp, S
+  - Shore, E
+  - Steinhart, A
+  - Stover, S
+  - Vu, T
+  - White, E

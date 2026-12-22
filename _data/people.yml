@@ -1,0 +1,420 @@
+current:
+- name: Melissa H. Pespeni
+  role: Professor of Biology and Director, Biology Graduate Program
+  photo: images/people/melissa-h-pespeni.jpg
+  bio: Melissa is an evolutionary biologist interested in identifying the molecular underpinnings of complex adaptive phenotypes
+    and understanding how ecological and evolutionary processes interact to shape a species’ or population’s capacity to adapt
+    to current and future biotic and abiotic challenges. Her research involves genomic and physiological analyses in both
+    natural and experimental populations. She is a Professor in the Department of Biology at the University of Vermont and
+    Director of its Biology Graduate Program, an Associate Editor for Proceedings of the Royal Society B and GENETICS, and
+    the elected Vice Chair (2027) and Chair (2029) of the Gordon Research Conference on Ecological and Evolutionary Genomics.
+    She founded and directed QuEST, an NSF Research Traineeship, and received UVM’s 2026 Scholar Teacher Award.
+  links:
+  - label: CV (PDF)
+    url: /files/Pespeni_CV.pdf
+  - label: Origin of a Biologist (essay)
+    url: /files/Origin-of-a-Biologist-Pespeni.pdf
+  - label: Email
+    url: mailto:mpespeni@uvm.edu
+- name: Daniel Sadler
+  role: Postdoctoral Researcher
+  photo: images/people/daniel-sadler.jpg
+  bio: Danny is a marine and evolutionary biologist who uses experimental approaches to understand adaptive potential from
+    phenotypic and genomic perspectives. In the Pespeni Lab he is assessing adaptive potential in sea urchins using seascape
+    genomics and genomic offset approaches. He won the 2026 UVM Research Week Postdoc Lightning Talk competition.
+  years:
+  - role: Postdoc
+    start: 2024
+    end: null
+- name: Alison Hall
+  role: Postdoctoral Researcher
+  photo: images/people/alison-hall.jpg
+  bio: Alison earned her PhD in the lab as an NSF QuEST fellow and is now a postdoc studying the evolutionary mechanisms that
+    underlie adaptation to climate change in marine ecosystems. She is excited to use genetic and genomic tools to conserve
+    biodiversity and understand the broader ecological implications of adaptation. Outside the lab, Alison enjoys playing
+    in the beautiful East Coast outdoors. She received the inaugural Planetary Health PhD Student Research Award in 2025.
+  years:
+  - role: PhD
+    start: 2019
+    end: 2026
+  - role: Postdoc
+    start: 2026
+    end: null
+- name: Kevin Hudnall
+  role: Planetary Health Postdoctoral Fellow
+  bio: Kevin is a Planetary Health Postdoctoral Fellow supported by the UVM Office of the Provost, co-advised with Drs. Elise
+    Lauterbur and Joaquin Nunez.
+  years:
+  - role: Postdoc
+    start: 2026
+    end: null
+  photo: images/people/kevin-hudnall.jpg
+- name: Ericka Griggs
+  role: PhD Candidate
+  photo: images/people/ericka-griggs.jpg
+  bio: Ericka is a PhD candidate and NSF GRFP fellow. Her love of loons and interests in wildlife health, disease and conservation
+    brought her to the lab after a master’s at Western Connecticut State University studying environmental and climate stresses
+    in breeding Common Loons. For her PhD, she is exploring how environmental contaminants and climate change affect pathogen
+    infection dynamics in birds including loons and eagles. Co-advised by Ellen Martinisen. Her talk received an honorable
+    mention at the 2026 American Ornithological Society meeting.
+  years:
+  - role: PhD
+    start: 2023
+    end: null
+- name: Sarah Stover
+  role: PhD Student
+  photo: images/people/sarah-stover.jpg
+  bio: Sarah is a PhD student, BilDS (formerly QuEST) fellow and R.C. Lewontin Early Award recipient from the Society for
+    the Study of Evolution, interested in transgenerational plasticity and how the parental environment can contribute to
+    offspring resilience and recruitment under stressful conditions, including effects on connectivity between populations.
+    When not in the lab, she enjoys drawing, camping and playing the fiddle.
+  years:
+  - role: PhD
+    start: 2024
+    end: null
+- name: Chanchal Saratkar
+  role: MS Student
+  photo: images/people/chanchal-saratkar.jpg
+  bio: Chanchal joined the lab in 2023 as an undergraduate, receiving a Summer Research Award and completing an Honors College
+    thesis on how excess nutrients, food availability and temperature affect the thermal tolerance of Lake Champlain copepods,
+    and is now in the Accelerated MS program with a Smithsonian Research Fellowship. Pictured doing a zooplankton tow in Lake
+    Champlain.
+  years:
+  - role: Undergraduate
+    start: 2023
+    end: 2025
+  - role: MS
+    start: 2025
+    end: null
+- name: Olivia Britton
+  role: Undergraduate Researcher
+  bio: Olivia is an Honors College thesis student studying copepod thermal limits across a eutrophication gradient in 10 Vermont
+    lakes. She received a Summer Undergraduate Research Fellowship in 2026.
+  photo: images/people/olivia-britton.jpg
+  years:
+  - role: Undergraduate
+    start: 2026
+    end: null
+- name: Kaiden Capsey
+  role: Undergraduate Researcher
+  photo: images/people/kaiden-capsey.jpg
+  bio: Kaiden is a Biology student interested in ecology and evolution. He grew up in Vermont and is an actively serving member
+    of the Vermont Army National Guard. He likes hiking, fishing and collecting Legos and vinyl.
+  years:
+  - role: Undergraduate
+    start: 2025
+    end: null
+- name: Luneiry (Luna) Monroy
+  role: Undergraduate Researcher
+  photo: images/people/luneiry-monroy.jpg
+  bio: Luneiry is a Microbiology BS major interested in host-pathogen interactions and the molecular mechanisms behind viral
+    and genetic mutations. Luna joined the lab in spring 2025 to work on the copepod microbiome experiment.
+  years:
+  - role: Undergraduate
+    start: 2025
+    end: null
+alumni:
+- name: Andrew McCracken
+  group: Former graduate students
+  photo: images/people/andrew-mccracken.jpg
+  in_lab: PhD, NSF Graduate Research Fellow, 2021–2026; co-advised with Dr. Joaquin Nunez
+  now: Impact+ Canada Postdoctoral Fellow
+  years:
+  - role: PhD
+    start: 2021
+    end: 2026
+  highlight: true
+- name: Victoria Glynn
+  group: Former postdocs
+  photo: images/people/victoria-glynn.jpg
+  in_lab: NSF Postdoctoral Research Fellow, 2024–2026
+  now: Postdoc-to-tenure-track position, Université du Québec à Rimouski
+  years:
+  - role: Postdoc
+    start: 2024
+    end: 2026
+  highlight: true
+- name: Emily Longman
+  group: Former postdocs
+  photo: images/people/emily-longman.jpg
+  in_lab: NSF Postdoctoral Research Fellow, 2023–2025
+  now: Postdoctoral researcher with Dr. Joaquin Nunez, UVM
+  years:
+  - role: Postdoc
+    start: 2023
+    end: 2025
+- name: Joaquin Nunez
+  group: Former postdocs
+  in_lab: Henderson-Harris Postdoctoral Research Fellow, 2023–2024
+  now: Tenure-track faculty in Biology, UVM
+  years:
+  - role: Postdoc
+    start: 2023
+    end: 2024
+  highlight: true
+  photo: images/people/joaquin-nunez.jpg
+- name: Matt Sasaki
+  group: Former postdocs
+  photo: images/people/matt-sasaki.jpg
+  in_lab: NSF Postdoctoral Research Fellow, 2022–2024
+  now: Tenure-track faculty, University of Massachusetts Lowell
+  years:
+  - role: Postdoc
+    start: 2022
+    end: 2024
+  highlight: true
+- name: Reid Brennan
+  group: Former postdocs
+  photo: images/people/reid-brennan.jpg
+  in_lab: NSF-funded Postdoctoral Associate, 2017–2021
+  now: Lead Scientist in ecological genomics, NOAA; previously junior faculty, GEOMAR, Kiel
+  years:
+  - role: Postdoc
+    start: 2017
+    end: 2021
+  highlight: true
+- name: Easton White
+  group: Former postdocs
+  in_lab: QuEST Postdoctoral Fellow, 2018–2020
+  now: Tenured professor, University of New Hampshire
+  years:
+  - role: Postdoc
+    start: 2018
+    end: 2020
+  photo: images/people/easton-white.jpg
+- name: Melanie Lloyd
+  group: Former postdocs
+  photo: images/people/melanie-lloyd.jpg
+  in_lab: NSF-funded Postdoctoral Associate, 2015–2018
+  now: High school science teacher in Vermont
+  years:
+  - role: Postdoc
+    start: 2015
+    end: 2018
+- name: Csenge Petak
+  group: Former graduate students
+  photo: images/people/csenge-petak.jpg
+  in_lab: PhD, NSF QuEST Fellow, 2019–2025; UVM Outstanding Dissertation Award
+  now: Postdoctoral Researcher, Max Planck Institute for Biology Tübingen & Friedrich Miescher Laboratory
+  years:
+  - role: PhD
+    start: 2019
+    end: 2025
+- name: Lauren Ashlock
+  group: Former graduate students
+  photo: images/people/lauren-ashlock.jpg
+  in_lab: PhD, NSF QuEST Fellow, 2016–2022
+  now: Assistant Project Scientist, White Abalone Culture Lab, UC Davis Bodega Marine Laboratory
+  years:
+  - role: PhD
+    start: 2016
+    end: 2022
+- name: Emily Shore (now Schmieder)
+  group: Former graduate students
+  photo: images/people/emily-shore.jpg
+  in_lab: Accelerated MS, 2018–2020; Research Technician, 2020–2021
+  now: Research Associate, Department of Surgery, University of Louisville
+  years:
+  - role: MS
+    start: 2018
+    end: 2020
+  - role: Technician
+    start: 2020
+    end: 2021
+- name: April Garrett
+  group: Former graduate students
+  photo: images/people/april-garrett.jpg
+  in_lab: MS, NSF Graduate Research Fellow, 2015–2020
+  now: Research technician, Arizona
+  years:
+  - role: MS
+    start: 2015
+    end: 2020
+- name: Sydney Sharp
+  group: Former undergraduates, interns and staff
+  in_lab: Honors College thesis on road salt and copepod thermal tolerance, 2024–2026
+  years:
+  - role: Undergraduate
+    start: 2024
+    end: 2026
+- name: Manali Rege-Colt
+  group: Former undergraduates, interns and staff
+  photo: images/people/manali-rege-colt.jpg
+  in_lab: Undergraduate researcher, 2019–2021; Research Technician, 2022–2023
+  now: Protected Species Acoustician, Massachusetts Department of Fish & Game
+  years:
+  - role: Undergraduate
+    start: 2019
+    end: 2021
+  - role: Technician
+    start: 2022
+    end: 2023
+- name: Heidi Hargarten
+  group: Former undergraduates, interns and staff
+  photo: images/people/heidi-hargarten.jpg
+  in_lab: Research Technician, 2015–2017
+  now: Molecular Biologist, US Department of Agriculture
+  years:
+  - role: Technician
+    start: 2015
+    end: 2017
+- name: Aly Rodger
+  group: Former undergraduates, interns and staff
+  photo: images/people/aly-rodger.jpg
+  in_lab: Honors College thesis and Carl Reidel Summer Research Award, 2023–2025
+  years:
+  - role: Undergraduate
+    start: 2023
+    end: 2025
+- name: Willow Walker
+  group: Former undergraduates, interns and staff
+  in_lab: Undergraduate researcher, 2023–2025
+  years:
+  - role: Undergraduate
+    start: 2023
+    end: 2025
+  now: Three Seas Master’s Student, Northeastern University
+- name: Lily Cubanski
+  group: Former undergraduates, interns and staff
+  photo: images/people/lily-cubanski.jpg
+  in_lab: Summer intern, 2025
+  years:
+  - role: Undergraduate
+    start: 2025
+    end: 2025
+- name: Jamie Cull-Host
+  group: Former undergraduates, interns and staff
+  photo: images/people/jamie-cull-host.jpg
+  in_lab: Summer intern, 2023
+  years:
+  - role: Undergraduate
+    start: 2023
+    end: 2023
+- name: Ali Arvelo
+  group: Former undergraduates, interns and staff
+  in_lab: Summer intern, 2023
+  years:
+  - role: Undergraduate
+    start: 2023
+    end: 2023
+- name: Ethan Korman
+  group: Former undergraduates, interns and staff
+  photo: images/people/ethan-korman.jpg
+  in_lab: Biological Science BS; host-pathogen and microbiome dynamics, 2023–2024
+  years:
+  - role: Undergraduate
+    start: 2023
+    end: 2024
+- name: Alanis Papoulias
+  group: Former undergraduates, interns and staff
+  photo: images/people/alanis-papoulias.jpg
+  in_lab: APLE and Kay Summer Research Awards; microplastics and copepod thermal tolerance, 2021–2023; then Master of Medical
+    Science, 2025
+  now: MD program, UVM Larner College of Medicine
+  years:
+  - role: Undergraduate
+    start: 2021
+    end: 2023
+- name: Sam Lerner
+  group: Former undergraduates, interns and staff
+  in_lab: Summer intern, 2021–2023
+  years:
+  - role: Undergraduate
+    start: 2021
+    end: 2023
+- name: Sonia John
+  group: Former undergraduates, interns and staff
+  in_lab: Summer intern, 2021
+  years:
+  - role: Undergraduate
+    start: 2021
+    end: 2021
+- name: Oumaima Sriji
+  group: Former undergraduates, interns and staff
+  in_lab: Summer intern, 2021
+  years:
+  - role: Undergraduate
+    start: 2021
+    end: 2021
+- name: Emily Kaloudis
+  group: Former undergraduates, interns and staff
+  in_lab: Honors College thesis, 2019–2022
+  now: MD program, UVM Larner College of Medicine
+  years:
+  - role: Undergraduate
+    start: 2019
+    end: 2022
+- name: Hannah Buscher
+  group: Former undergraduates, interns and staff
+  in_lab: Honors College thesis and SURF award, 2019–2022
+  years:
+  - role: Undergraduate
+    start: 2019
+    end: 2022
+- name: Jessica Crooker
+  group: Former undergraduates, interns and staff
+  in_lab: Honors College thesis and SURF award, 2019–2020
+  now: MD/PhD program, SUNY Upstate Medical University
+  years:
+  - role: Undergraduate
+    start: 2019
+    end: 2020
+- name: Mackenzie Kerner
+  group: Former undergraduates, interns and staff
+  in_lab: Independent research on sea urchin genetics, 2019–2020
+  years:
+  - role: Undergraduate
+    start: 2019
+    end: 2020
+- name: Chelsea Darwin
+  group: Former undergraduates, interns and staff
+  photo: images/people/chelsea-darwin.jpg
+  in_lab: Honors College thesis and APLE award, 2018–2020
+  now: MS in Environmental Studies, University of Pennsylvania
+  years:
+  - role: Undergraduate
+    start: 2018
+    end: 2020
+- name: Anya Steinhart
+  group: Former undergraduates, interns and staff
+  photo: images/people/anya-steinhart.jpg
+  in_lab: Kay Summer Research Award, 2017–2019
+  now: Senior Research Technician, Memorial Sloan Kettering Cancer Center
+  years:
+  - role: Undergraduate
+    start: 2017
+    end: 2019
+- name: Aubrey Pelletier
+  group: Former undergraduates, interns and staff
+  photo: images/people/aubrey-pelletier.jpg
+  in_lab: Honors College thesis and APLE award, 2017–2019
+  now: Aquatic Biologist, Colorado Parks and Wildlife
+  years:
+  - role: Undergraduate
+    start: 2017
+    end: 2019
+- name: Kaitlin (Kate) Huber
+  group: Former undergraduates, interns and staff
+  photo: images/people/kate-huber.jpg
+  in_lab: Honors thesis, 2016–2019
+  now: PhD program, UVM (after an MS at the University of East Anglia)
+  years:
+  - role: Undergraduate
+    start: 2016
+    end: 2019
+- name: Ryan Tartre
+  group: Former undergraduates, interns and staff
+  in_lab: Honors College thesis (with Dr. Joe Roman), 2016
+  years:
+  - role: Undergraduate
+    start: 2016
+    end: 2016
+- name: Rebecca (Becky) Nesnevich
+  group: Former undergraduates, interns and staff
+  photo: images/people/becky-nesnevich.jpg
+  in_lab: Honors College thesis and APLE award, 2015–2018
+  now: DVM, Cummings School of Veterinary Medicine, Tufts University
+  years:
+  - role: Undergraduate
+    start: 2015
+    end: 2018

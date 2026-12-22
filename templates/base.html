@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.tagline }}">
+<link rel="icon" href="/images/site/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="page-{{ page }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/images/site/logo.png" alt="" width="40" height="40"><span>{{ site.title }}</span></a>
+    <nav aria-label="Main">
+      {% for href, label in [('/research/','Research'),('/publications/','Publications'),('/people/','People'),('/news/','News'),('/photos/','Photos'),('/join/','Join us')] %}
+      <a href="{{ href }}"{% if page and href.strip('/') == page %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="footer">
+  <div class="wrap foot">
+    <div>
+      <div class="foot-title">{{ site.title }}</div>
+      <p>{{ site.department }}<br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+    </div>
+    <nav aria-label="Elsewhere">
+      <a href="{{ site.links.google_scholar }}">Google Scholar</a>
+      <a href="{{ site.links.github }}">GitHub</a>
+      <a href="{{ site.links.researchgate }}">ResearchGate</a>
+      <a href="/resources/">Resources</a>
+    </nav>
+  </div>
+  <div class="wrap small">© {{ year }} {{ site.title }}, University of Vermont</div>
+</footer>
+</body>
+</html>

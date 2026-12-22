@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker">{{ site.department }}</p>
+      <h1>{{ site.hero_title }}</h1>
+      <p class="lede">{{ site.hero_text }}</p>
+      <div class="actions">
+        <a class="btn primary" href="/research/">Explore our research</a>
+        <a class="btn ghost" href="/join/">Join the lab</a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="/{{ site.hero_image }}" alt="{{ site.hero_caption }}">
+    </figure>
+  </div>
+</section>
+
+<section class="highlights">
+  <div class="wrap hl-grid">
+    {% for h in site.highlights %}
+    {% if h.link %}<a class="hl" href="{{ h.link }}"><div class="hl-fig">{{ h.figure }} <span aria-hidden="true">→</span></div><div class="hl-text">{{ h.text }}</div></a>{% else %}<div class="hl"><div class="hl-fig">{{ h.figure }}</div><div class="hl-text">{{ h.text }}</div></div>{% endif %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section-head">
+    <h2>Research</h2>
+    <a class="more" href="/research/">All research →</a>
+  </div>
+  <div class="cards">
+    {% for r in research if r.home is not false %}
+    <a class="card" href="/research/#{{ r.title|slugify }}">
+      <img src="/{{ r.image }}" alt="{{ r.image_alt }}" loading="lazy">
+      <h3>{{ r.title }}</h3>
+      <p>{{ r.summary }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band violet-soft">
+  <div class="wrap split">
+    <div class="split-side">
+      <h2>Selected publications</h2>
+      <p class="muted">Recent highlights from the lab.</p>
+      <a class="more" href="/publications/">All publications →</a>
+    </div>
+    <ol class="pub-list">
+      {% for p in featured %}
+      <li>
+        {% include "pub.html" %}
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="split">
+    <div class="split-main">
+      <h2>People</h2>
+      <p class="muted">Led by Melissa Pespeni, the lab brings together postdocs, graduate students and undergraduates working across genomics, physiology and ecology.</p>
+      <figure class="lab-photo"><img src="/{{ site.lab_photo }}" alt="{{ site.lab_photo_caption }}" loading="lazy"><figcaption>{{ site.lab_photo_caption }}</figcaption></figure>
+      <a class="more" href="/people/">Meet the lab →</a>
+    </div>
+    <div class="split-main">
+      <h3 class="h3">Where our alumni go</h3>
+      <ul class="alumni-list">
+        {% for a in alumni %}
+        <li><span class="name">{{ a.name }}</span><span>{{ a.now }}</span></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section top-rule">
+  <div class="section-head">
+    <h2>Lab news</h2>
+    <a class="more" href="/news/">All news →</a>
+  </div>
+  <div class="news-grid">
+    {% for n in news %}
+    <a class="news-card" href="{{ n.url }}">
+      {% if n.image %}<img src="{{ n.image if n.image.startswith('http') else '/' ~ n.image }}" alt="" loading="lazy"{% if n.image_position %} style="object-position: {{ n.image_position }}"{% endif %}>{% endif %}
+      <div class="date">{{ n.date|monthyear }}</div>
+      <h3>{{ n.title }}</h3>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band violet">
+  <div class="wrap join-band">
+    <div>
+      <h2>Join us</h2>
+      <p>We welcome curious, collaborative scientists at every stage. Prospective graduate students, postdocs and undergraduates: tell us what questions excite you.</p>
+    </div>
+    <a class="btn light" href="/join/">Opportunities and how to apply</a>
+  </div>
+</section>
+{% endblock %}

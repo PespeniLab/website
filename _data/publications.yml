@@ -1,0 +1,410 @@
+- year: 2026
+  authors: Longman, E.K., Nunez, J.C.B., Sanford, E., and Pespeni, M.H.
+  title: Revealing the abiotic and biotic drivers of past and future local adaptation in a coastal dogwhelk
+  journal: Proceedings of the National Academy of Sciences
+  status: in review
+  preprint: https://www.biorxiv.org/content/10.64898/2026.08.21.746321v1
+- year: 2026
+  authors: Sadler, D.E., McCracken, A.R., Deir, C., Bassett, C., Vu, T.B., Nunez, J.C.B., and Pespeni, M.H.
+  title: A novel CTmax assay reveals divergent thermal acclimation capacity across three ecologically distinct sea urchins
+  journal: Conservation Physiology
+  status: in review
+  preprint: https://doi.org/10.64898/2026.08.19.745849
+- year: 2026
+  authors: Fox, T., Becker-Klein, R., and Pespeni, M.H.
+  title: 'Asset-based mentoring and ethics of care: A mixed methods study about building belonging and research confidence in STEM'
+  journal: Journal of STEM Education
+  status: in revision
+- year: 2026
+  authors: Hall, A.E., Rege-Colt, M., and Pespeni, M.H.
+  title: Developmental temperature drives distinct transcriptomic responses to acute temperatures and correlated differences in thermal tolerance
+  journal: Molecular Ecology
+  status: accepted
+  preprint: https://doi.org/10.1101/2025.09.18.676804
+- year: 2026
+  authors: Sasaki, M., Rodger, A., Saratkar, C., Sharp, S., Cull-Host, J., Real, Y., and Pespeni, M.H.
+  title: Seasonal acclimation of copepod community thermal limits
+  journal: Ecology
+  volume: '107'
+  issue: '10'
+  pages: e70564
+  doi: 10.1002/ecy.70564
+  press:
+  - label: UVM press release
+    url: https://www.uvm.edu/water/news/copepods-and-lake-champlains-changing-temperatures
+- year: 2026
+  authors: Petak, C.†, Sadler, D.†, Pespeni, M.H.*, and Nunez, J.C.B.*
+  title: Signals of natural selection across regions of low recombination in wild populations of the purple sea urchin, Strongylocentrotus purpuratus
+  journal: Genome Biology and Evolution
+  volume: '18'
+  issue: '10'
+  pages: evag232
+  doi: 10.1093/gbe/evag232
+  note: † and * equal contributions
+- year: 2026
+  authors: Brennan, R.S., and Pespeni, M.H.
+  title: A role for epigenetics in rapid adaptation
+  journal: Trends in Genetics
+  featured: true
+- year: 2026
+  authors: Longman, E.K., Nunez, J.C.B., Sanford, E., and Pespeni, M.H.
+  title: Geographic divergence in population genomics and shell morphology reveal history of glacial refugia in a coastal dogwhelk
+  journal: Proceedings of the Royal Society B
+  volume: '293'
+  issue: '2070'
+  pages: '20253148'
+  doi: 10.1098/rspb.2025.3148
+- year: 2026
+  authors: McCracken, A., Nunez, J.C.B., and Pespeni, M.H.
+  title: Early immune-microbiome disruption during initial sea star wasting outbreak in Southeast Alaska
+  journal: Proceedings of the Royal Society B
+  volume: '293'
+  issue: '2069'
+  pages: '20252947'
+  doi: 10.1098/rspb.2025.2947
+- year: 2025
+  authors: Petak, C., Frati, L., Vroomans, R., Pespeni, M.H., and Cheney, N.
+  title: Across a range of variable environments the evolution of evolvability varies, while robustness and average fitness increase
+  journal: Proceedings of the National Academy of Sciences
+  volume: '122'
+  issue: '51'
+  pages: e2519469122
+  doi: 10.1073/pnas.2519469122
+  featured: true
+  press:
+  - label: UVM press release
+    url: https://www.uvm.edu/uvmnews/news/one-and-done-not-enough-pnas-study-challenges-traditional-evolutionary-research
+- year: 2025
+  authors: deMayo, J.A., Brennan, R.S., Pespeni, M.H., Jaspers, C., Varpe, O., Lee, C.E., and Dam, H.G.
+  title: Limits and costs of adaptation in the Anthropocene
+  journal: Trends in Ecology & Evolution
+  volume: '40'
+  issue: '12'
+  pages: 1225–1233
+- year: 2025
+  authors: Brennan, R.S., deMayo, J.A., Finiguerra, M.B., Baumann, H., Dam, H.G., and Pespeni, M.H.
+  title: Complementary genetic and epigenetic changes shape rapid adaptation to multiple global change stressors
+  journal: Proceedings of the National Academy of Sciences
+  volume: '122'
+  issue: '29'
+  pages: e2422782122
+  doi: 10.1073/pnas.2422782122
+  featured: true
+  press:
+  - label: UVM press release
+    url: https://www.uvm.edu/uvmnews/news/molecular-hope-tiny-ocean-creatures-reveal-dual-paths-climate-resilience
+- year: 2024
+  authors: Ashlock, L., Darwin, C., Crooker, J., deMayo, J.A., Dam, H.G., and Pespeni, M.H.
+  title: Developmental temperature, more than long-term evolution, defines thermal tolerance in an estuarine copepod
+  journal: Ecology and Evolution
+  volume: '14'
+  issue: '2'
+  pages: e10995
+  doi: 10.1002/ece3.10995
+- year: 2023
+  authors: deMayo, J.A., Brennan, R.S., Pespeni, M.H., Finiguerra, M.B., Norton, L., Park, G., Baumann, H., and Dam, H.G.
+  title: Simultaneous warming and acidification limits population fitness and reveals phenotype costs for a marine copepod
+  journal: Proceedings of the Royal Society B
+  volume: '290'
+  issue: '2006'
+  pages: '20231033'
+  doi: 10.1098/rspb.2023.1033
+- year: 2023
+  authors: Petak, C., Frati, L., Pespeni, M.H.*, and Cheney, N.*
+  title: 'Coping with seasons: evolutionary dynamics of gene networks in a changing environment'
+  journal: Proceedings of the Companion Conference on Genetic and Evolutionary Computation
+  pages: 163–166
+  note: '* equal contributions'
+- year: 2023
+  authors: Pespeni, M.H., and Lloyd, M.M.
+  title: Sea stars resist wasting through active immune and collagen systems
+  journal: Proceedings of the Royal Society B
+  volume: '290'
+  pages: '20230347'
+  doi: 10.1098/rspb.2023.0347
+- year: 2023
+  authors: McCracken, A.R., Christensen, B.M., Munteanu, D., Case, B.K.M., Lloyd, M.M., Hebert, K.P., and Pespeni, M.H.
+  title: Microbial dysbiosis precedes signs of Sea Star Wasting Disease in wild populations of Pycnopodia helianthoides
+  journal: Frontiers in Marine Science
+  volume: '10'
+  pages: '1130912'
+  doi: 10.3389/fmars.2023.1130912
+- year: 2023
+  authors: Petak, C., Frati, L., Brennan, R.S., and Pespeni, M.H.
+  title: Whole genome sequencing reveals regulatory and low pleiotropy variants underlie local adaptation to environmental variability in purple sea urchins
+  journal: The American Naturalist
+  volume: '202'
+  issue: '4'
+  pages: 571–586
+  doi: 10.1086/726013
+- year: 2022
+  authors: Brennan, R.S., deMayo, J.A., Dam, H.G., Finiguerra, M.B., Baumann, H., Buffalo, V., and Pespeni, M.H.
+  title: Experimental evolution reveals the genomic mechanisms of rapid adaptation to warming and acidification in a marine copepod
+  journal: Proceedings of the National Academy of Sciences
+  volume: '119'
+  issue: '38'
+  pages: e2201521119
+  doi: 10.1073/pnas.2201521119
+  featured: true
+  press:
+  - label: Popular article in The Scientist
+    url: https://www.the-scientist.com/news-opinion/combining-climate-stressors-leads-to-unique-changes-in-the-genome-71021
+  - label: GEOMAR press release
+    url: https://www.geomar.de/n8610
+  - label: Graphical abstract
+    url: /files/AtonsaEE_graphicalAbstract.pdf
+  - label: Poster presented at PEQG22
+    url: https://figshare.com/articles/poster/Pespeni_PEQG_2022_poster/19985267
+- year: 2022
+  authors: Brennan, R.S., deMayo, J.A., Dam, H.G., Finiguerra, M.B., Baumann, H., and Pespeni, M.H.
+  title: Loss and recovery of transcriptional plasticity after long-term adaptation to global change conditions in a marine copepod
+  journal: Nature Communications
+  volume: '13'
+  issue: '1'
+  pages: '1147'
+  doi: 10.1038/s41467-022-28742-6
+  press:
+  - label: UVM Today
+    url: https://www.uvm.edu/news/story/nature-study-ocean-life-may-adapt-climate-change-hidden-costs
+  - label: Discover Magazine
+    url: https://www.discovermagazine.com/planet-earth/a-tiny-yet-vital-organism-may-adapt-to-climate-change-with-hidden-costs
+- year: 2022
+  authors: Shore, E.A., Huber, K., Garrett, A.D., and Pespeni, M.H.
+  title: Four plastic additives reduce larval growth and survival in the sea urchin Strongylocentrotus purpuratus
+  journal: Marine Pollution Bulletin
+  volume: '175'
+  pages: '113385'
+  doi: 10.1016/j.marpolbul.2022.113385
+- year: 2021
+  authors: Dam, H.G., deMayo, J.A., Park, G., Norton, L., He, X., Finiguerra, M.B., Baumann, H., Brennan, R.S., and Pespeni, M.H.
+  title: Rapid, but limited, zooplankton adaptation to simultaneous warming and acidification
+  journal: Nature Climate Change
+  volume: '11'
+  pages: 780–786
+- year: 2021
+  authors: Shore, E.A., deMayo, J.A., and Pespeni, M.H.
+  title: Microplastics reduce net population growth and fecal pellet sinking rates for the marine copepod, Acartia tonsa
+  journal: Environmental Pollution
+  volume: '284'
+  pages: '117379'
+  doi: 10.1016/j.envpol.2021.117379
+  press:
+  - label: Press release
+    url: https://www.uvm.edu/news/story/massive-burden-microplastic
+- year: 2021
+  authors: Pespeni, M.H., and Moczek, A.P.
+  title: Signals of selection beyond bottlenecks between exotic populations of the bull-headed dung beetle, Onthophagus taurus
+  journal: Evolution & Development
+  volume: '23'
+  issue: '2'
+  pages: 86–99
+- year: 2020
+  authors: Garrett, A., Brennan, R.S., Steinhart, A., Pelletier, A., and Pespeni, M.H.
+  title: Unique genomic and phenotypic responses to extreme and variable pH conditions in purple urchin larvae
+  journal: Integrative and Comparative Biology
+  volume: '60'
+  issue: '2'
+  pages: 318–331
+- year: 2019
+  authors: Palumbi, S.R., Evans, T.G., Pespeni, M.H., and Somero, G.N.
+  title: 'Present and future adaptation of marine species assemblages: DNA-based insights into climate change from studies of physiology, genomics and evolution'
+  journal: Oceanography
+  volume: '32'
+  issue: '3'
+  pages: 82–93
+- year: 2019
+  authors: Brennan, R.S., Garrett, A., Huber, K., Hargarten, H., and Pespeni, M.H.
+  title: Rare genetic variation and balanced polymorphisms are important for survival in global change conditions
+  journal: Proceedings of the Royal Society B
+  volume: '286'
+  pages: '20190943'
+  doi: 10.1098/rspb.2019.0943
+  press:
+  - label: UVM press release
+    url: https://www.uvm.edu/uvmnews/news/why-noahs-ark-wont-work
+- year: 2018
+  authors: Lloyd, M.M., and Pespeni, M.H.
+  title: Microbiome shifts with onset and progression of Sea Star Wasting Disease revealed through time course sampling
+  journal: Scientific Reports
+  volume: '8'
+  issue: '1'
+  pages: '16476'
+  doi: 10.1038/s41598-018-34697-w
+  press:
+  - label: UVM press release
+    url: https://www.uvm.edu/uvmnews/news/microbiome-implicated-sea-star-wasting-disease
+  - label: WCAX TV
+    url: https://www.wcax.com/content/news/UVM-researcher-making-waves-in-marine-biology-research-503624231.html
+  - label: Monterey Herald
+    url: https://www.montereyherald.com/2018/11/21/microbes-shed-new-light-on-mysterious-sea-star-disease/
+  - label: Quartz
+    url: https://qz.com/1458463/starfish-wasting-disease-is-due-in-part-to-microbiome-imbalance/
+- year: 2018
+  authors: Maynard, A., Bible, J.M., Pespeni, M.H., Sanford, E., and Evans, T.G.
+  title: Transcriptomic responses to extreme low salinity among locally adapted populations of Olympia oyster
+  journal: Molecular Ecology
+  volume: '27'
+  pages: 4225–4240
+- year: 2018
+  authors: Laruson, A.J., Coppard, S.E., Pespeni, M.H., and Reed, F.A.
+  title: Gene expression across tissues, sex, and life stages in the sea urchin Tripneustes gratilla
+  journal: Marine Genomics
+  volume: '41'
+  pages: 12–18
+- year: 2017
+  authors: Pespeni, M.H., Ladner, J.T., and Moczek, A.P.
+  title: Signals of selection in conditionally expressed genes in the diversification of three horned beetle species
+  journal: Journal of Evolutionary Biology
+  volume: '30'
+  issue: '9'
+  pages: 1644–1657
+- year: 2017
+  authors: Evans, T.G.*, Pespeni, M.H.*, Hofmann, G.E., Palumbi, S.R., and Sanford, E.
+  title: Transcriptomic responses to seawater acidification among sea urchin populations inhabiting a natural pH mosaic
+  journal: Molecular Ecology
+  doi: 10.1111/mec.14038
+  note: '* equal contributions'
+- year: 2016
+  authors: Lloyd, M.M., Makukhov, A., and Pespeni, M.H.
+  title: Loss of genetic diversity as a consequence of selection in response to high pCO2
+  journal: Evolutionary Applications
+  volume: '9'
+  issue: '9'
+  pages: 1124–1132
+- year: 2015
+  authors: De Wit, P.*, Pespeni, M.H.*, and Palumbi, S.R.
+  title: 'SNP genotyping and population genomics from expressed sequences: current advances and future possibilities'
+  journal: Molecular Ecology
+  volume: '24'
+  issue: '10'
+  pages: 2310–2323
+  note: '* equal contributions'
+- year: 2015
+  authors: Evans, T.G., Padilla-Gamiño, J.L., Kelly, M.W., Pespeni, M.H., Chan, F., Menge, B.A., Gaylord, B., Hill, T.M., Russell, A.D., Palumbi, S.R., Sanford, E., and Hofmann, G.E.
+  title: 'Ocean acidification research in the ‘post-genomic’ era: roadmaps from the purple sea urchin Strongylocentrotus purpuratus'
+  journal: Comparative Biochemistry and Physiology Part B
+  volume: '185'
+  pages: 33–42
+- year: 2014
+  authors: Kijimoto, T., Snell-Rood, E.C., Pespeni, M.H., Rocha, G., Kafadar, K., and Moczek, A.P.
+  title: The nutritionally responsive transcriptome of the polyphenic beetle Onthophagus taurus and the importance of sexual dimorphism and body region
+  journal: Proceedings of the Royal Society B
+  volume: '281'
+  issue: '1797'
+  pages: '20142084'
+- year: 2014
+  authors: Moczek, A.P., Kijimoto, T., Snell-Rood, E., Rocha, G., Pespeni, M.H., and Kafadar, K.
+  title: 'Evolutionary and ecological genomics of developmental plasticity: novel approaches and first insights from the study of horned beetles'
+  journal: Ecological Genomics (C. Landry and N. Aubin-Horth, eds.), Springer
+  pages: 127–148
+  note: Book chapter
+- year: 2013
+  authors: Pespeni, M.H., Chan, F., Menge, B.A., and Palumbi, S.R.
+  title: Signs of adaptation to local pH conditions across an environmental mosaic in the California Current Ecosystem
+  journal: Integrative and Comparative Biology
+  volume: '53'
+  issue: '5'
+  pages: 857–870
+- year: 2013
+  authors: Pespeni, M.H., Sanford, E., Gaylord, B., Hill, T.M., Hosfelt, J.D., Jaris, H., LaVigne, M., Lenz, E., Russell, A.D., Young, M.K., and Palumbi, S.R.
+  title: Evolutionary change during experimental ocean acidification
+  journal: Proceedings of the National Academy of Sciences
+  volume: '110'
+  issue: '17'
+  pages: 6937–6942
+  doi: 10.1073/pnas.1220673110
+  note: Press coverage by Nature, Scientific American, New Scientist, Mother Jones and Science News for Kids
+  featured: true
+- year: 2013
+  authors: Pespeni, M.H., and Palumbi, S.R.
+  title: Signals of selection in outlier loci in a widely dispersing species across an environmental mosaic
+  journal: Molecular Ecology
+  volume: '22'
+  issue: '13'
+  pages: 3580–3597
+- year: 2013
+  authors: Pespeni, M.H., Barney, B., and Palumbi, S.R.
+  title: Differences in the regulation of growth and biomineralization genes revealed through long-term common-garden acclimation and experimental genomics in the purple sea urchin
+  journal: Evolution
+  volume: '67'
+  issue: '7'
+  pages: 1901–1914
+- year: 2012
+  authors: Kijimoto, T.*, Pespeni, M.H.*, Beckers, O.*, and Moczek, A.P.
+  title: 'Beetle horns and horned beetles: emerging models in developmental evolution and ecology'
+  journal: WIREs Developmental Biology
+  volume: '2'
+  issue: '3'
+  pages: 405–418
+  note: '* equal contributions'
+- year: 2012
+  authors: De Wit, P.*, Pespeni, M.H.*, Ladner, J.T., Barshis, D.J., Seneca, F., Jaris, H., Overgaard Therkildsen, N., Morikawa, M., and Palumbi, S.R.
+  title: 'The Simple Fool’s Guide to population genomics via RNA-Seq: an introduction to high-throughput sequencing data analysis'
+  journal: Molecular Ecology Resources
+  volume: '12'
+  pages: 1058–1067
+  note: '* equal contributions'
+- year: 2012
+  authors: Pespeni, M.H., Garfield, D.A., Manier, M.K., and Palumbi, S.R.
+  title: Genome-wide polymorphisms show unexpected targets of natural selection
+  journal: Proceedings of the Royal Society B
+  volume: '279'
+  issue: '1732'
+  pages: 1412–1420
+- year: 2010
+  authors: Pespeni, M.H., Oliver, T.A., Manier, M.K., and Palumbi, S.R.
+  title: 'Restriction Site Tiling Analysis: accurate discovery and quantitative genotyping of genome-wide polymorphisms using nucleotide arrays'
+  journal: Genome Biology
+  volume: '11'
+  pages: R44
+- year: 2007
+  authors: Woodson, C.B., Eerkes-Medrano, D.I., Flores-Morales, A., Foley, M.M., Henkel, S.K., Hessing-Lewis, M., Jacinto, D., Needles, L., Nishizaki, M.T., O’Leary, J., Ostrander, C.E., Pespeni, M.H., Schwager, K.B., Tyburczy, J.A., Weersing, K.A., Kirincich, A.R., Barth, J.A., McManus, M.A., and Washburn, L.
+  title: Local diurnal upwelling driven by sea breezes in northern Monterey Bay
+  journal: Continental Shelf Research
+  volume: '27'
+  issue: '18'
+  pages: 2289–2302
+- year: 2007
+  authors: Pespeni, M.H., Hodnett, M., Abayasiriwardana, K.S., Roux, J., Howard, M., Broaddus, V.C., and Pittet, J.F.
+  title: Sensitization of mesothelioma cells to tumor necrosis factor–related apoptosis–inducing ligand–induced apoptosis by heat stress via the inhibition of the 3-phosphoinositide-dependent kinase 1/Akt pathway
+  journal: Cancer Research
+  volume: '67'
+  pages: 2865–2871
+- year: 2006
+  authors: Godzich, M., Hodnett, M., Frank, J.A., Su, G., Pespeni, M.H., Angel, A., Howard, M.B., Matthay, M.A., and Pittet, J.F.
+  title: Activation of the stress protein response prevents the development of pulmonary edema by inhibiting VEGF cell signaling in a model of lung ischemia-reperfusion injury in rats
+  journal: The FASEB Journal
+  volume: '20'
+  pages: 1519–1521
+- year: 2005
+  authors: Roux, J., Kawakatsu, H., Gartland, B., Pespeni, M.H., Sheppard, D., Matthay, M.A., Canessa, C., and Pittet, J.F.
+  title: Interleukin-1β decreases expression of the epithelial sodium channel α-subunit in lung epithelial cells via a p38 MAP kinase-dependent signaling pathway
+  journal: Journal of Biological Chemistry
+  volume: '280'
+  pages: 18579–18589
+- year: 2005
+  authors: Pespeni, M.H., Mackersie, R.C., Lee, H., Morabito, D., Hodnett, M., Howard, M., and Pittet, J.F.
+  title: Serum levels of Hsp60 measured early after injury correlate with the development of acute lung injury following severe trauma
+  journal: Journal of Surgical Research
+  volume: '126'
+  pages: 41–47
+- year: 2005
+  authors: Pespeni, M.H., Hodnett, M., and Pittet, J.F.
+  title: In vivo stress preconditioning
+  journal: Methods
+  volume: '35'
+  pages: 158–164
+- year: 2004
+  authors: Pittet, J.F.*, Lee, H.*, Pespeni, M.H.*, O’Mahony, A., Roux, J., and Welch, W.J.
+  title: Stress-induced inhibition of the NF-κB signaling pathway results from the insolubilization of the IκB kinase complex following its dissociation from Hsp90
+  journal: Journal of Immunology
+  volume: '174'
+  pages: 384–394
+  note: '* equal contributions'
+- year: 2004
+  authors: Lee, H.*, Pespeni, M.H.*, Roux, J., Dennery, P.A., Matthay, M.A., and Pittet, J.F.
+  title: HO-1 induction restores c-AMP-dependent lung epithelial fluid transport following severe hemorrhage in rats
+  journal: The FASEB Journal
+  volume: '19'
+  pages: 287–289
+  note: '* equal contributions'

@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>Publications</h1>
+    <p class="lede">Click a title to read the article. <strong>Lab trainees are in bold.</strong> For PDFs, email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    <p class="profile-links"><a href="{{ site.links.google_scholar }}">Google Scholar</a><a href="{{ site.links.orcid }}">ORCID</a><a href="{{ site.links.researchgate }}">ResearchGate</a></p>
+  </div>
+</section>
+<div class="wrap section pubs">
+  {% if unpublished %}
+  <h2 class="year" id="in-review">In review and in press</h2>
+  <ol class="pub-list">
+    {% for p in unpublished %}
+    <li>
+      {% include "pub.html" %}
+    </li>
+    {% endfor %}
+  </ol>
+  {% endif %}
+  {% for year, items in pub_years %}
+  <h2 class="year" id="y{{ year }}">{{ year }}</h2>
+  <ol class="pub-list">
+    {% for p in items %}
+    <li>
+      {% include "pub.html" %}
+    </li>
+    {% endfor %}
+  </ol>
+  {% endfor %}
+</div>
+{% endblock %}

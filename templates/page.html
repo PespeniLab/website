@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head"><div class="wrap"><h1>{{ title }}</h1></div></section>
+<div class="wrap section {% if fm.image %}with-side{% else %}narrow{% endif %}">
+  <div class="prose">{{ body }}</div>
+  {% if fm.image %}<figure class="side-photo"><img src="/{{ fm.image }}" alt="{{ fm.image_alt }}"></figure>{% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head">
+  <div class="wrap">
+    <h1>Research</h1>
+    <p class="lede">Our research asks how organisms adapt to environmental variation across time and space. We aim to uncover how genetic, epigenetic, structural genomic and microbial variation interact to shape adaptive capacity in the face of abiotic and biotic stressors.</p>
+    <p class="lede">We work with copepods, sea stars and sea urchins, chosen for their ecological importance, inspiring biodiversity and tractability in the lab. Combining experimental, genomic and computational tools, we drill down to mechanisms at the molecular level and scale up to how ecological and evolutionary dynamics maintain or constrain adaptive potential.</p>
+  </div>
+</section>
+<div class="wrap section">
+  {% for r in research %}
+  <article class="theme" id="{{ r.title|slugify }}">
+    <img src="/{{ r.image }}" alt="{{ r.image_alt }}" loading="lazy">
+    <div class="prose">
+      <h2>{{ r.title }}</h2>
+      {{ r.body|md }}
+      {% if r.grants %}<p class="small muted">Funding: {{ r.grants }}</p>{% endif %}
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

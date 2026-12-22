@@ -1,0 +1,5 @@
+{# One publication, in the same format everywhere on the site #}
+{% set url = ('https://doi.org/' ~ p.doi) if p.doi else (p.link or p.preprint or ('https://scholar.google.com/scholar?q=' ~ (p.title|urlencode))) %}
+<a class="pub-title" href="{{ url }}">{{ p.title }}</a>
+<div class="pub-meta">{{ p.authors|authors }} ({{ p.year }}). <em>{{ p.journal }}</em>{% if p.volume %} {{ p.volume }}{% if p.issue %}({{ p.issue }}){% endif %}{% endif %}{% if p.pages %}{% if p.volume %}: {% else %}, {% endif %}{{ p.pages }}{% endif %}.{% if p.status %} <span class="tag">{{ p.status }}</span>{% endif %}{% if p.preprint and not p.doi %} <a class="tag-link" href="{{ p.preprint }}">Preprint</a>{% endif %}{% if p.note %} <span class="note">{{ p.note }}.</span>{% endif %}</div>
+{% if p.press or (p.preprint and p.doi) %}<div class="pub-press">{% if p.preprint and p.doi %}<a href="{{ p.preprint }}">Preprint</a>{% endif %}{% for x in p.press or [] %}<a href="{{ x.url }}">{{ x.label }}</a>{% endfor %}</div>{% endif %}
