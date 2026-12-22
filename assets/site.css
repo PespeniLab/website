@@ -232,3 +232,13 @@ a.hl:hover .hl-fig span { margin-left: 4px; }
 
 /* Journal names stand out in citations */
 .pub-meta em.journal { font-weight: 600; color: var(--violet); }
+
+/* Back-to-top button: appears after scrolling down a page */
+.to-top { position: fixed; right: 24px; bottom: 24px; width: 46px; height: 46px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; background: var(--violet); color: #fff;
+  box-shadow: 0 4px 14px rgba(15,46,54,.25); opacity: 0; visibility: hidden; transform: translateY(8px);
+  transition: opacity .25s, transform .25s, visibility .25s, background .2s; z-index: 50; }
+.to-top.show { opacity: 1; visibility: visible; transform: none; }
+.to-top:hover, .to-top:focus-visible { background: #E9824A; }
+@media (max-width: 600px) { .to-top { right: 16px; bottom: 16px; width: 42px; height: 42px; } }
+@media print { .to-top { display: none; } }

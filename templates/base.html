@@ -41,5 +41,19 @@
   </div>
   <div class="wrap small">© {{ year }} {{ site.title }}, University of Vermont</div>
 </footer>
+<a href="#top" class="to-top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<script>
+(function () {
+  var b = document.querySelector('.to-top');
+  function check() { b.classList.toggle('show', window.scrollY > window.innerHeight * 1.5); }
+  window.addEventListener('scroll', check, { passive: true }); check();
+  b.addEventListener('click', function (e) {
+    e.preventDefault();
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    b.blur();
+  });
+})();
+</script>
 </body>
 </html>
