@@ -17,11 +17,14 @@
   </div>
 </section>
 
-<section class="highlights">
-  <div class="wrap hl-grid">
+<section class="highlights" aria-labelledby="hl-label">
+  <div class="wrap hl-wrap">
+  <h2 class="hl-label" id="hl-label">Lab highlights</h2>
+  <div class="hl-grid">
     {% for h in site.highlights %}
     {% if h.link %}<a class="hl" href="{{ h.link }}"><div class="hl-fig">{{ h.figure }} <span aria-hidden="true">→</span></div><div class="hl-text">{{ h.text }}</div></a>{% else %}<div class="hl"><div class="hl-fig">{{ h.figure }}</div><div class="hl-text">{{ h.text }}</div></div>{% endif %}
     {% endfor %}
+  </div>
   </div>
 </section>
 
