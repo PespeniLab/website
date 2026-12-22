@@ -70,7 +70,14 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+EXTERNAL_LINK = re.compile(r'<a (?![^>]*\btarget=)([^>]*\bhref="https?://(?!(?:www\.)?pespenilab\.org)[^"]*"[^>]*)>')
+
+
 def write(path, content):
+    # Links that leave the site (papers, press, profiles) open in a new tab;
+    # links between our own pages stay in the same tab.
+    if path.endswith(".html"):
+        content = EXTERNAL_LINK.sub(r'<a \1 target="_blank" rel="noopener">', content)
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
