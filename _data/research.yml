@@ -1,15 +1,15 @@
 - title: Measuring adaptive evolution in action
   image: images/research/copepod.jpg
   image_alt: The copepod Acartia tonsa under the microscope
-  summary: Experimental evolution in copepods reveals how genetic, epigenetic and plastic responses work together
+  summary: Experimental evolution in copepods reveals how genetic, epigenetic, and plastic responses work together
     as populations adapt to warming and acidification.
   body: 'Experimental evolution lets us watch adaptation happen. We use the coastal copepod *Acartia tonsa*, a foundational
     species at the base of marine food webs with a two- to three-week generation time, to measure how populations
-    evolve under warming, acidification and their combination.
+    evolve under warming, acidification, and their combination.
 
 
     After 25 generations, we found that the combined stressors were strongly synergistic: about half of the selection
-    response was unique to the combined treatment, concentrated in genes for development, ion homeostasis and metabolism
+    response was unique to the combined treatment, concentrated in genes for development, ion homeostasis, and metabolism
     ([PNAS, 2022](https://doi.org/10.1073/pnas.2201521119)). Populations adapted to future-ocean conditions lost
     transcriptional plasticity but regained it within a few generations, and kept the genetic capacity to re-adapt
     ([Nature Communications, 2022](https://doi.org/10.1038/s41467-022-28742-6)). For the first time in any experimental
@@ -28,7 +28,7 @@
   image_alt: Sea stars collected in Southeast Alaska
   summary: Host immunity and microbiome dynamics in the largest marine epidemic on record, from lab time courses
     to field sampling in Alaska.
-  body: 'Sea star wasting is the largest marine epidemic on record, by the number of species affected, mortality
+  body: 'Sea star wasting is the largest marine epidemic on record, by the number of species affected, mortality,
     and geographic scope, starting along the US West Coast and now around the world. In the only longitudinal study
     of the disease, we found that the microbial community turns over as wasting progresses, with *Vibrio*, known
     echinoderm pathogens, doubling at the first symptoms ([Scientific Reports, 2018](https://www.nature.com/articles/s41598-018-34697-w)).
@@ -48,7 +48,7 @@
   image_alt: Rocky intertidal at Sand Hill Bluff, California
   summary: Whole-genome studies of purple sea urchins and coastal dogwhelks show how environmental variation and
     history shape adaptive potential, and help predict future maladaptation.
-  body: 'Seasonal swings in temperature, gradients in food availability, disease outbreaks and freshwater pulses
+  body: 'Seasonal swings in temperature, gradients in food availability, disease outbreaks, and freshwater pulses
     from storms can all fuel the capacity to respond to future change. Even in the purple sea urchin, a species
     whose larvae disperse widely, we find fine-scale local adaptation.
 
@@ -64,7 +64,7 @@
     We are now linking locally adapted variants to dozens of environmental variables to forecast how much populations
     will be mismatched to future conditions (genomic offset), and extending this to an “ecosystem offset” across
     rocky intertidal and kelp forest species of the California Current. This work is supported by a new $1.1 million
-    NSF award (2026–2029) to integrate genomics, physiology and ecology to predict intertidal ecosystem resilience.
+    NSF award (2026–2029) to integrate genomics, physiology, and ecology to predict intertidal ecosystem resilience.
     [New thermal tolerance assays](https://doi.org/10.64898/2026.08.19.745849) (preprint) are also revealing how
     differently three urchin species can acclimate to heat.
 
@@ -75,16 +75,16 @@
     and [new work](https://www.biorxiv.org/content/10.64898/2026.08.21.746321v1) (preprint) is separating the abiotic
     and biotic drivers of past and future local adaptation in this species.'
   grants: NSF, Integrating Genomics, Physiology and Ecology to Predict Intertidal Ecosystem Resilience ($1.1M, 2026–2029;
-    led by Dr. Daniel Sadler and Dr. Pespeni with co-PIs Drs. Stephen Keller, Joaquin Nunez and James deMayo)
+    led by Dr. Daniel Sadler and Dr. Pespeni with co-PIs Drs. Stephen Keller, Joaquin Nunez, and James deMayo)
 - title: Freshwater copepods in a changing climate
   image: images/research/lake-champlain-tow.jpg
   image_alt: Zooplankton tow on Lake Champlain
   summary: From Lake Champlain to lakes across Vermont, how freshwater copepods cope with seasonal warming, road
-    salt and excess nutrients.
+    salt, and excess nutrients.
   body: 'Copepods are a key link in freshwater food webs, too. Building on our marine copepod work, we now study
     freshwater copepod communities in Lake Champlain and lakes across Vermont. We showed that copepod communities
     shift their thermal limits with the seasons ([Ecology, 2026](https://doi.org/10.1002/ecy.70564)), and current
-    projects ask how road salt, excess nutrients, food availability and eutrophication change how much heat these
+    projects ask how road salt, excess nutrients, food availability, and eutrophication change how much heat these
     animals can tolerate.
 
 
@@ -95,9 +95,9 @@
 - title: Genomic tools for non-model organisms
   image: images/research/variegated-urchins.jpg
   image_alt: Variegated sea urchins
-  summary: Widely used guides, pipelines and new genomes that open genomics to researchers working on organisms
+  summary: Widely used guides, pipelines, and new genomes that open genomics to researchers working on organisms
     beyond traditional models.
-  body: 'Many researchers studying non-model organisms lack the resources and guidance to design, process and analyze
+  body: 'Many researchers studying non-model organisms lack the resources and guidance to design, process, and analyze
     genome-scale data. We co-authored [The Simple Fool’s Guide to Population Genomics](http://sfg.stanford.edu/)
     ([Molecular Ecology Resources, 2012](/resources/)), a widely used step-by-step resource for RNA-seq and SNP
     analysis, along with reviews on SNP genotyping from expressed sequences ([Molecular Ecology, 2015](/files/DeWit-Pespeni-Palumbi-2015-SNP-genotyping.pdf)).
@@ -110,9 +110,9 @@
   home: false
   image: images/research/copepods-dish.jpg
   image_alt: Copepods in a dish
-  summary: How plastic leachates and microplastics affect larval development, survival, fitness and behavior in
+  summary: How plastic leachates and microplastics affect larval development, survival, fitness, and behavior in
     urchins and copepods.
   body: Students in the lab have also designed and led their own studies of plastics and pollutants, testing how
-    four previously unstudied plastic additives affect larval sea urchin growth, development and survival ([Marine
+    four previously unstudied plastic additives affect larval sea urchin growth, development, and survival ([Marine
     Pollution Bulletin, 2022](https://doi.org/10.1016/j.marpolbul.2022.113385)), and how microplastics affect copepod
-    population growth, fecal pellet sinking and thermal tolerance.
+    population growth, fecal pellet sinking, and thermal tolerance.

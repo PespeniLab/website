@@ -1,5 +1,5 @@
 ---
-title: Graduations, awards and a busy Research Week
+title: Graduations, awards, and a busy Research Week
 date: 2025-05-19
 image: images/news/2025-05-19-petak-hooding.jpg
 ---
@@ -14,7 +14,7 @@ Spring 2025 brought lots to celebrate:
 
 During UVM Research Week and the Student Research Conference in April, **Aly Rodger** gave her Honors thesis talk, **Sarah Stover** presented a poster, **Danny Sadler** and **Andrew McCracken** presented at the postdoc showcase and conference, and **Lily Cubanski** presented her infographic in the Genetics & Society session.
 
-We also welcomed **Lily Cubanski**, **Kaiden Capsey** and **Luna Monroy** to the lab this spring to work on our copepod microbiome experiment with Dr. Victoria Glynn.
+We also welcomed **Lily Cubanski**, **Kaiden Capsey**, and **Luna Monroy** to the lab this spring to work on our copepod microbiome experiment with Dr. Victoria Glynn.
 
 ![Dr. Melissa Pespeni and Dr. Csenge Petak in their doctoral regalia at commencement](/images/news/2025-05-19-petak-hooding.jpg)
 

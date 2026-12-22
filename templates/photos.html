@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% block content %}
-<section class="page-head"><div class="wrap"><h1>Photos</h1><p class="lede">Fieldwork, lab life and celebrations.</p></div></section>
+<section class="page-head"><div class="wrap"><h1>Photos</h1><p class="lede">Fieldwork, lab life, and celebrations.</p></div></section>
 <div class="wrap section gallery">
   {% for p in photos %}
   <figure><img src="/{{ p.photo }}" alt="{{ p.caption or 'Pespeni Lab photo' }}" loading="lazy">{% if p.caption %}<figcaption>{{ p.caption }}</figcaption>{% endif %}</figure>

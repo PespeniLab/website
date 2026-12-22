@@ -60,7 +60,7 @@ Cut their entry from `current:` and add it under `alumni:` like this:
 ```
 
 `group` must match one of: `Former postdocs`, `Former graduate students`,
-`Former undergraduates, interns and staff` (or invent a new group name).
+`Former undergraduates, interns, and staff` (or invent a new group name).
 Alumni with a `now:` line can appear in "Where our alumni go" on the home page.
 
 ## Add a paper

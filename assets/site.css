@@ -219,6 +219,6 @@ a.hl:hover .hl-fig span { margin-left: 4px; }
 
 /* Keep faces in frame: crop photos from near the top rather than the middle */
 .news-card img, .lab-photo img, .person img, .alum img, .card img, .theme img { object-position: 50% 22%; }
-.hl-wrap { padding-top: 28px; padding-bottom: 32px; }
+.hl-wrap { padding-top: 56px; padding-bottom: 36px; }
 .hl-wrap .hl-grid { padding: 0; }
 .hl-label { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--muted); letter-spacing: 0; margin: 0 0 16px; }

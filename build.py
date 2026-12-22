@@ -7,6 +7,7 @@ a file changes. To preview on your own computer:
 then open _site/index.html in a browser.
 """
 import datetime
+import hashlib
 import html
 import os
 import re
@@ -171,7 +172,9 @@ def main():
     env.filters["slugify"] = slugify
     env.filters["nicedate"] = lambda d: d.strftime("%B %-d, %Y") if d else ""
     env.filters["monthyear"] = lambda d: d.strftime("%B %Y") if d else ""
-    common = dict(site=site, year=datetime.date.today().year)
+    # A fingerprint of the stylesheet, so browsers load the new one after every change
+    css_version = hashlib.md5(open(os.path.join(ROOT, "assets", "site.css"), "rb").read()).hexdigest()[:8]
+    common = dict(site=site, year=datetime.date.today().year, css_version=css_version)
 
     def render(template, out_path, **kw):
         write(out_path, env.get_template(template).render(**common, **kw))
