@@ -31,7 +31,7 @@ h3, .h3 { font-family: var(--serif); font-size: 24px; font-weight: 600; line-hei
 .topbar { background: var(--ocean); color: #E8EEF0; position: sticky; top: 0; z-index: 5; }
 .bar { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between; padding-top: 10px; padding-bottom: 10px; }
 .brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; font-family: var(--serif); font-size: 26px; font-weight: 600; }
-.brand img { width: 56px; height: 56px; border-radius: 50%; }
+.brand img { width: 60px; height: 60px; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 15px; font-weight: 500; }
 .topbar nav a { color: #E8EEF0; text-decoration: none; padding: 8px 0; border-bottom: 2px solid transparent; }
 .topbar nav a:hover, .topbar nav a[aria-current] { color: #fff; border-bottom-color: var(--orange); }
