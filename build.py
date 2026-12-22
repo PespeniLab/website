@@ -73,11 +73,28 @@ def slugify(s):
 EXTERNAL_LINK = re.compile(r'<a (?![^>]*\btarget=)([^>]*\bhref="https?://(?!(?:www\.)?pespenilab\.org)[^"]*"[^>]*)>')
 
 
+FILE_LINK = re.compile(r'href="(/files/[^"?#]+)"')
+_file_versions = {}
+
+
+def versioned_file(m):
+    url = m.group(1)
+    local = os.path.join(ROOT, url.lstrip("/"))
+    if not os.path.isfile(local):
+        return m.group(0)
+    if url not in _file_versions:
+        _file_versions[url] = hashlib.md5(open(local, "rb").read()).hexdigest()[:8]
+    return f'href="{url}?v={_file_versions[url]}"'
+
+
 def write(path, content):
     # Links that leave the site (papers, press, profiles) open in a new tab;
     # links between our own pages stay in the same tab.
     if path.endswith(".html"):
         content = EXTERNAL_LINK.sub(r'<a \1 target="_blank" rel="noopener">', content)
+        # Files we host (CV, PDFs) get a version tag that changes when the file
+        # changes, so browsers always fetch the newest copy.
+        content = FILE_LINK.sub(versioned_file, content)
     full = os.path.join(OUT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
