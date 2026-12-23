@@ -119,6 +119,15 @@ current:
   - role: Undergraduate
     start: 2025
     end: null
+- name: Anna McPeak
+  role: Undergraduate Researcher
+  photo: images/people/anna-mcpeak.jpg
+  bio: Anna is a junior Zoology major with a Wildlife Biology minor who joined the lab in fall 2025. She is interested in
+    ecology, evolutionary biology, and conservation. Outside of the lab, she loves to be outside, draw, and play guitar!
+  years:
+  - role: Undergraduate
+    start: 2025
+    end: null
 alumni:
 - name: Andrew McCracken
   group: Former graduate students
@@ -238,6 +247,7 @@ alumni:
     end: 2020
 - name: Sydney Sharp
   group: Former undergraduates, interns, and staff
+  photo: images/people/sydney-sharp.jpg
   in_lab: Honors College thesis on road salt and copepod thermal tolerance, 2024–2026
   years:
   - role: Undergraduate
@@ -274,6 +284,7 @@ alumni:
     end: 2025
 - name: Willow Walker
   group: Former undergraduates, interns, and staff
+  photo: images/people/willow-walker.jpg
   in_lab: Undergraduate researcher, 2023–2025
   years:
   - role: Undergraduate
@@ -352,6 +363,7 @@ alumni:
     end: 2022
 - name: Hannah Buscher
   group: Former undergraduates, interns, and staff
+  photo: images/people/hannah-buscher.jpg
   in_lab: Honors College thesis and SURF award, 2019–2022
   years:
   - role: Undergraduate
